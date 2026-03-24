@@ -45,7 +45,7 @@ const STEPS = [
     duration: "Week 8",
     title: "Production Deployment",
     desc: "Zero-downtime deployment to production. Monitoring configured, docs delivered, and your team fully onboarded.",
-    points: ["Production-ready deployment", "Monitoring & alerting setup", "Full documentation handover", "30-day post-launch support"],
+    points: ["Production-ready deployment", "Monitoring & alerting setup", "Full documentation handover", "6 months FREE post-launch support"],
     color: "var(--blue)",
   },
 ]
@@ -110,7 +110,7 @@ export default function Process() {
               Guarantee
             </div>
             <div style={{ fontSize: ".9rem", color: "var(--white-85)", lineHeight: 1.6 }}>
-              Production-ready delivery in under <strong style={{ color: "var(--white)" }}>8 weeks</strong> — or we work for free until it is.
+              Production-ready in <strong style={{ color: "var(--white)" }}>8 weeks</strong> or we work for free until it is — plus <strong style={{ color: "var(--cyan-light)" }}>6 months FREE</strong> post-launch support.
             </div>
           </div>
         </div>
